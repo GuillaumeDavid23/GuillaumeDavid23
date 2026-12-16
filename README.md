@@ -14,9 +14,20 @@ I'm Guillaume, a full-stack developer and founder of **Hexoria**, based in Franc
 
 ## Selected professional work
 
-<picture>
-  <img src="./assets/portfolio.svg" alt="Six professional projects: CLCOM Academy, La Coop’ des Experts, Hexoria, Alpyra, Mairie de Boufflers and L’Agence Expert." width="100%">
-</picture>
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/miniature-clcom.png" alt="CLCOM Academy" width="100%"></td>
+    <td width="50%"><img src="./assets/miniature-back-coop.png" alt="La Coop’ des Experts" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/miniature-hexoria.png" alt="Hexoria" width="100%"></td>
+    <td width="50%"><img src="./assets/miniature-alpyra.png" alt="Alpyra" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/miniature-boufflers.png" alt="Mairie de Boufflers" width="100%"></td>
+    <td width="50%"><img src="./assets/miniature-agence-expert.png" alt="L’Agence Expert" width="100%"></td>
+  </tr>
+</table>
 
 <details>
 <summary>Project details</summary>
