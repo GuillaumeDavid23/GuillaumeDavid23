@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Guillaume David — Full-stack developer</title><desc id="desc">Founder of Hexoria, building software that solves real problems.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#18263c"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="#55d6be" stroke-width="2"><path opacity=".2" d="M1050 16l126 73v146l-126 73-126-73V89z"/><path opacity=".45" d="M1050 56l91 52v104l-91 52-91-52V108z"/><path d="M1050 96l56 32v64l-56 32-56-32v-64z"/><path d="M1026 144l-17 16 17 16m48-32 17 16-17 16m-16-37-16 42"/></g>
+<rect x="64" y="52" width="30" height="4" rx="2" fill="#55d6be"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><text x="108" y="60" font-size="16" letter-spacing="3" font-weight="600" fill="#90e5d6">HEXORIA / INDEPENDENT DEVELOPER</text><text x="64" y="137" font-size="59" font-weight="700" fill="#f3f6fb">Guillaume David</text><text x="67" y="184" font-size="28" fill="#c1ccdc">Full-stack developer &amp; founder of Hexoria</text><text x="67" y="240" font-size="19" fill="#90e5d6">Web applications · APIs · Mobile · Open source</text></g></svg>
