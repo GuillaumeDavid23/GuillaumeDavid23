@@ -13,6 +13,12 @@ I'm Guillaume, a full-stack developer and founder of **Hexoria**, based in Franc
 
 My work spans business applications, mobile experiences, automation and open-source software — from the first idea to deployment.
 
+## Current focus
+
+- Building tailor-made business applications and APIs through **Hexoria**.
+- Developing offline-first navigation for electric vehicles.
+- Designing maintainable software, intuitive interfaces and reproducible deployments.
+
 ## Featured project
 
 ### [VoltNav](https://github.com/GuillaumeDavid23/volt)
